@@ -1,5 +1,7 @@
 # un-utm
 
+<img src="icons/icon-128.png" width="96" height="96" alt="un-utm icon">
+
 URL の `utm_source` を取り除く Chrome 拡張機能。
 
 ```text
