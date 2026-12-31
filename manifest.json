@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "un-utm",
+  "version": "1.1.0",
+  "minimum_chrome_version": "91",
+  "description": "Remove utm_source tracking parameters from HTTP(S) page navigation.",
+  "permissions": [
+    "declarativeNetRequest"
+  ],
+  "host_permissions": [
+    "http://*/*",
+    "https://*/*"
+  ],
+  "declarative_net_request": {
+    "rule_resources": [
+      {
+        "id": "remove_utm_source",
+        "enabled": true,
+        "path": "rules.json"
+      }
+    ]
+  }
+}
