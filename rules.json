@@ -11,12 +11,8 @@
     "condition": {
       "regexFilter": "^(https?://[^?#]+)\\?utm_source(?:=[^&#]*)?(?:&utm_source(?:=[^&#]*)?)*&?(#.*)?$",
       "isUrlFilterCaseSensitive": false,
-      "resourceTypes": [
-        "main_frame"
-      ],
-      "requestMethods": [
-        "get"
-      ]
+      "resourceTypes": ["main_frame"],
+      "requestMethods": ["get"]
     }
   },
   {
@@ -31,12 +27,8 @@
     "condition": {
       "regexFilter": "^(https?://[^?#]+\\?)utm_source(?:=[^&#]*)?(?:&utm_source(?:=[^&#]*)?)*&([^#]+)(#.*)?$",
       "isUrlFilterCaseSensitive": false,
-      "resourceTypes": [
-        "main_frame"
-      ],
-      "requestMethods": [
-        "get"
-      ]
+      "resourceTypes": ["main_frame"],
+      "requestMethods": ["get"]
     }
   },
   {
@@ -51,12 +43,8 @@
     "condition": {
       "regexFilter": "^(https?://[^?#]+\\?[^#]*?)&utm_source(?:=[^&#]*)?(?:&utm_source(?:=[^&#]*)?)*(&[^#]+)?&?(#.*)?$",
       "isUrlFilterCaseSensitive": false,
-      "resourceTypes": [
-        "main_frame"
-      ],
-      "requestMethods": [
-        "get"
-      ]
+      "resourceTypes": ["main_frame"],
+      "requestMethods": ["get"]
     }
   }
 ]
